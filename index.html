@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#2E8B57">
+    <meta name="description" content="CIARTEC - Semana de Ciências, Artes e Tecnologia. Evento educacional interdisciplinar que integra ciências, artes e tecnologia">
+    <title>CIARTEC - Semana de Ciências, Artes e Tecnologia</title>
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <div class="nav__logo">
+                <i class="fas fa-graduation-cap"></i>
+                <span>CIARTEC</span>
+            </div>
+            
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="#home" class="nav__link active-link">Início</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#about" class="nav__link">Sobre</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#activities" class="nav__link">Atividades</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#game" class="nav__link">Jogo</a>
+                    </li>
+                </ul>
+                
+                <div class="nav__close" id="nav-close">
+                    <i class="fas fa-times"></i>
+                </div>
+            </div>
+            
+            <div class="nav__actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Alternar tema">
+                    <i class="fas fa-moon"></i>
+                </button>
+                
+                <div class="nav__toggle" id="nav-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Home Section -->
+        <section class="home section" id="home">
+            <div class="home__container container">
+                <div class="home__content">
+                    <h1 class="home__title">
+                        Bem-vindo ao <span class="home__title-accent">CIARTEC</span>
+                    </h1>
+                    <p class="home__description">
+                        Semana de Ciências, Artes e Tecnologia - Um evento educacional interdisciplinar que integra 
+                        diferentes campos do conhecimento para fomentar a criatividade, inovação e integração entre 
+                        ciências, artes e tecnologia.
+                    </p>
+                    <div class="home__buttons">
+                        <a href="#about" class="btn btn--primary">
+                            <span>Conhecer o Evento</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="#game" class="btn btn--secondary">
+                            <span>Jogo Educativo</span>
+                            <i class="fas fa-gamepad"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="home__image">
+                    <div class="home__blob">
+                        <div class="home__blob-content">
+                            <i class="fas fa-flask home__blob-icon"></i>
+                            <i class="fas fa-palette home__blob-icon"></i>
+                            <i class="fas fa-laptop-code home__blob-icon"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about section" id="about">
+            <div class="container">
+                <h2 class="section__title">Sobre o CIARTEC</h2>
+                <p class="section__subtitle">Integração entre Ciências, Artes e Tecnologia</p>
+                
+                <div class="about__container">
+                    <div class="about__content">
+                        <div class="about__cards">
+                            <div class="about__card">
+                                <div class="about__card-icon">
+                                    <i class="fas fa-graduation-cap"></i>
+                                </div>
+                                <h3 class="about__card-title">Objetivo Educacional</h3>
+                                <p class="about__card-description">
+                                    Fomentar a criatividade, inovação e integração entre diferentes campos do conhecimento.
+                                </p>
+                            </div>
+                            
+                            <div class="about__card">
+                                <div class="about__card-icon">
+                                    <i class="fas fa-users"></i>
+                                </div>
+                                <h3 class="about__card-title">Participação Estudantil</h3>
+                                <p class="about__card-description">
+                                    Permitir aos estudantes apresentar projetos que combinam ciências, artes e tecnologia.
+                                </p>
+                            </div>
+                            
+                            <div class="about__card">
+                                <div class="about__card-icon">
+                                    <i class="fas fa-handshake"></i>
+                                </div>
+                                <h3 class="about__card-title">Integração Comunitária</h3>
+                                <p class="about__card-description">
+                                    Conectar escolas com a comunidade, mostrando possibilidades de carreira e desenvolvimento.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about__stats">
+                        <div class="about__stat">
+                            <div class="about__stat-number">500+</div>
+                            <div class="about__stat-label">Estudantes Participantes</div>
+                        </div>
+                        <div class="about__stat">
+                            <div class="about__stat-number">50+</div>
+                            <div class="about__stat-label">Projetos Apresentados</div>
+                        </div>
+                        <div class="about__stat">
+                            <div class="about__stat-number">20+</div>
+                            <div class="about__stat-label">Escolas Envolvidas</div>
+                        </div>
+                        <div class="about__stat">
+                            <div class="about__stat-number">3</div>
+                            <div class="about__stat-label">Áreas Integradas</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Activities Section -->
+        <section class="services section" id="activities">
+            <div class="container">
+                <h2 class="section__title">Atividades do CIARTEC</h2>
+                <p class="section__subtitle">Programação educacional interdisciplinar</p>
+                
+                <div class="services__container">
+                    <div class="services__card">
+                        <div class="services__icon">
+                            <i class="fas fa-flask"></i>
+                        </div>
+                        <h3 class="services__title">Feira de Ciências</h3>
+                        <p class="services__description">
+                            Exposição de projetos científicos, experimentos e inovações tecnológicas desenvolvidas pelos estudantes.
+                        </p>
+                    </div>
+                    
+                    <div class="services__card">
+                        <div class="services__icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <h3 class="services__title">Mostra de Artes</h3>
+                        <p class="services__description">
+                            Apresentação de trabalhos artísticos que integram tecnologia e criatividade.
+                        </p>
+                    </div>
+                    
+                    <div class="services__card">
+                        <div class="services__icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <h3 class="services__title">Oficinas Tecnológicas</h3>
+                        <p class="services__description">
+                            Minicursos e oficinas práticas em programação, robótica e tecnologia educacional.
+                        </p>
+                    </div>
+                    
+                    <div class="services__card">
+                        <div class="services__icon">
+                            <i class="fas fa-microphone"></i>
+                        </div>
+                        <h3 class="services__title">Palestras e Debates</h3>
+                        <p class="services__description">
+                            Conversas com profissionais sobre carreiras em ciências, artes e tecnologia.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Game Section -->
+        <section class="game section" id="game">
+            <div class="container">
+                <h2 class="section__title">Jogo Educativo</h2>
+                <p class="section__subtitle">Aprenda sobre sustentabilidade de forma divertida!</p>
+                
+                <div class="game__container">
+                    <div class="game__board" id="game-board">
+                        <div class="game__trash" id="trash"></div>
+                        <div class="game__overlay" id="game-overlay">
+                            <div class="game__message">
+                                <h3>Pressione "Iniciar" para começar!</h3>
+                                <p>Use as setas ou WASD para mover</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="game__info">
+                        <div class="game__stats">
+                            <div class="game__stat">
+                                <span class="game__stat-label">Pontuação</span>
+                                <span class="game__stat-value" id="score">0</span>
+                            </div>
+                            <div class="game__stat">
+                                <span class="game__stat-label">Vidas</span>
+                                <span class="game__stat-value" id="lives">3</span>
+                            </div>
+                            <div class="game__stat">
+                                <span class="game__stat-label">Recorde</span>
+                                <span class="game__stat-value" id="high-score">0</span>
+                            </div>
+                        </div>
+                        
+                        <div class="game__instructions">
+                            <h3>Como Jogar:</h3>
+                            <ul>
+                                <li><i class="fas fa-arrow-up"></i> Use as setas ou WASD</li>
+                                <li><i class="fas fa-leaf"></i> Colete as folhas verdes</li>
+                                <li><i class="fas fa-user"></i> Evite os humanos</li>
+                                <li><i class="fas fa-trophy"></i> Colete todas para vencer!</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="game__controls">
+                            <button class="btn btn--primary" id="start-btn">Iniciar</button>
+                            <button class="btn btn--secondary" id="pause-btn" disabled>Pausar</button>
+                            <button class="btn btn--outline" id="reset-btn">Reiniciar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__section">
+                    <div class="footer__logo">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>CIARTEC</span>
+                    </div>
+                    <p class="footer__description">
+                        Semana de Ciências, Artes e Tecnologia - Integrando conhecimento e fomentando a inovação educacional.
+                    </p>
+                    <div class="footer__social">
+                        <a href="#" class="footer__social-link" aria-label="Facebook">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="#" class="footer__social-link" aria-label="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="footer__social-link" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="footer__social-link" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer__section">
+                    <h3 class="footer__title">Links Rápidos</h3>
+                    <ul class="footer__links">
+                        <li><a href="#home" class="footer__link">Início</a></li>
+                        <li><a href="#about" class="footer__link">Sobre</a></li>
+                        <li><a href="#activities" class="footer__link">Atividades</a></li>
+                        <li><a href="#game" class="footer__link">Jogo</a></li>
+                    </ul>
+                </div>
+                
+            </div>
+            
+            <div class="footer__bottom">
+                <p>&copy; 2025 CIARTEC. Todos os direitos reservados.</p>
+                <p>Desenvolvido com <i class="fas fa-heart"></i> para a educação e inovação.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top -->
+    <a href="#" class="scrollup" id="scroll-up">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
